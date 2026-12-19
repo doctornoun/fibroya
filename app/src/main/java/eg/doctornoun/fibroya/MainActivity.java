@@ -15,7 +15,7 @@ import android.webkit.WebViewClient;
 public class MainActivity extends Activity {
 
     // رابط تطبيق فيبرويا
-    private static final String START_URL = "https://p-imalxgyxvajuj5ils7jxnuo67y.app.pally.site/#k=1797791637.e240a496057560d6e97e3752b69969d6";
+    private static final String START_URL = "https://fibroya-f7.app.pally.site/";
 
     private WebView webView;
 
